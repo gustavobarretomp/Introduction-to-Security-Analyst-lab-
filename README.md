@@ -1,38 +1,51 @@
 # TryHackMe – Introduction to Security Analyst
 
-**Learning Path:** SOC Level 1  
-**Platform:** TryHackMe  
-**Category:** Blue Team | Security Operations  
-**Status:** Completed
+![SOC Level 1](https://img.shields.io/badge/TryHackMe-SOC%20Level%201-red)
+![Category](https://img.shields.io/badge/Category-Blue%20Team-blue)
+![Focus](https://img.shields.io/badge/Focus-SOC%20Operations-green)
 
-## Objective
+## About This Lab
 
-Understand the daily responsibilities of a Security Operations Center (SOC) Analyst through a simulated security incident investigation.
+This repository documents my practical learning journey in cybersecurity through the TryHackMe SOC Level 1 learning path.
+
+In this exercise, I explored the responsibilities of a Security Operations Center (SOC) Analyst and performed a simulated security incident investigation.
 
 ## Investigation Workflow
 
-### 1. SOC Dashboard – Alert Monitoring
+### 1. SOC Dashboard – Security Monitoring
 
 Inspected the SOC dashboard and identified critical security alerts, including unauthorized SSH login attempts and a successful SSH authentication from a suspicious IP address.
 
+![SOC Dashboard](screenshots/01-soc-dashboard.png)
+
 ### 2. IP Hunter – Threat Intelligence
 
-Investigated the suspicious IP address using the IP reputation tool.
+Investigated the suspicious IP address using the IP Hunter tool.
 
-The simulated intelligence database classified the address as malicious and associated it with port scanning, Command and Control (C2), and PlugX activity.
+The simulated threat intelligence database classified the IP as malicious and associated it with:
+
+- Port Scanning
+- Command and Control (C2)
+- PlugX
+
+![IP Hunter](screenshots/02-ip-hunter.png)
 
 ### 3. Team Chat – Incident Escalation
 
-Communicated the findings to a Senior Security Analyst and escalated the incident after identifying a successful authentication from the malicious IP.
+Communicated the findings to a Senior Security Analyst and escalated the incident after identifying a successful SSH authentication from the malicious IP.
+
+![Team Chat](screenshots/03-team-chat.png)
 
 ### 4. Firewall – Threat Containment
 
 Performed the simulated firewall blocking procedure to prevent further connections from the malicious IP while the investigation continued.
 
+![Firewall](screenshots/04-firewall.png)
+
 ## Skills Practiced
 
-- SOC Monitoring
-- Security Alert Triage
+- Security Monitoring
+- Alert Triage
 - Threat Intelligence
 - IOC Investigation
 - SSH Security Monitoring
@@ -42,12 +55,14 @@ Performed the simulated firewall blocking procedure to prevent further connectio
 
 ## Key Takeaways
 
-This exercise demonstrated the importance of identifying suspicious activity, validating threat intelligence, communicating security incidents, and applying containment measures.
+This practical exercise helped me understand the workflow of a SOC Analyst, from identifying suspicious activities to investigating threats, escalating incidents and applying containment measures.
 
-## Evidence
+## Platform
 
-Screenshots documenting each stage of the practical exercise are available in the `screenshots/` directory.
+[TryHackMe – SOC Level 1](https://tryhackme.com/path/outline/soclevel1)
 
-## Disclaimer
+---
 
-Educational laboratory performed in the TryHackMe simulated environment.
+**Author:** Gustavo Barreto Meneses Pacheco
+
+*Educational project developed for cybersecurity learning and professional development.*
