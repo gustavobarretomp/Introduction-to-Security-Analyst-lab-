@@ -34,13 +34,13 @@ The simulated threat intelligence database classified the IP as malicious and as
 
 Communicated the findings to a Senior Security Analyst and escalated the incident after identifying a successful SSH authentication from the malicious IP.
 
-![Team Chat](Introduction-to-Security-Analyst/screenshots/03-team-chat.png)
+![Team Chat](Introduction-to-Security-Analyst/screenshots/-03-team-chat.png)
 
 ### 4. Firewall – Threat Containment
 
 Performed the simulated firewall blocking procedure to prevent further connections from the malicious IP while the investigation continued.
 
-![Firewall](Introduction-to-Security-Analyst/screenshots/04-firewall.png)
+![Firewall](Introduction-to-Security-Analyst/screenshots/-04-firewall.png)
 
 ## Skills Practiced
 
