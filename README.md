@@ -16,7 +16,7 @@ In this exercise, I explored the responsibilities of a Security Operations Cente
 
 Inspected the SOC dashboard and identified critical security alerts, including unauthorized SSH login attempts and a successful SSH authentication from a suspicious IP address.
 
-![SOC Dashboard](01-soc-dashboard.png)
+![SOC Dashboard](Introduction-to-Security-Analyst/screenshots/01-soc-dashboard.png)
 
 ### 2. IP Hunter – Threat Intelligence
 
@@ -28,19 +28,19 @@ The simulated threat intelligence database classified the IP as malicious and as
 - Command and Control (C2)
 - PlugX
 
-![IP Hunter](02-ip-hunter.png)
+![IP Hunter](Introduction-to-Security-Analyst/screenshots/02-ip-hunter.png)
 
 ### 3. Team Chat – Incident Escalation
 
 Communicated the findings to a Senior Security Analyst and escalated the incident after identifying a successful SSH authentication from the malicious IP.
 
-![Team Chat](03-team-chat.png)
+![Team Chat](Introduction-to-Security-Analyst/screenshots/03-team-chat.png)
 
 ### 4. Firewall – Threat Containment
 
 Performed the simulated firewall blocking procedure to prevent further connections from the malicious IP while the investigation continued.
 
-![Firewall](04-firewall.png)
+![Firewall](Introduction-to-Security-Analyst/screenshots/04-firewall.png)
 
 ## Skills Practiced
 
